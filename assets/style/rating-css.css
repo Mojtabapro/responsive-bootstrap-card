@@ -1,0 +1,54 @@
+.card-footer {
+    color: #a3a9ab;
+    font-size: 13px;
+    position: absolute;
+    right: 20px;
+    left: 20px;
+    bottom: 18px;
+}
+
+.card-footer i {
+    font-size: 21px;
+    margin-right: 6px;
+}
+
+.icon-comment {
+    margin-left: 10px;
+}
+
+
+.rating {
+    display: flex;
+    width: 56%;
+    justify-content: left;
+    height: 40px;
+    overflow: hidden;
+    flex-direction: row-reverse;
+    position: relative;
+}
+
+.rating-0 {
+    filter: grayscale(100%);
+}
+
+
+
+.rating>label {
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    background-image: url("../imgs/star-2.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 76%;
+    transition: 0.3s;
+    margin-top: auto;
+}
+
+label#_1 {
+    background-image: url("../imgs/star-1.svg");
+}
+
+label#_2 {
+    background-image: url("../imgs/star-1.svg");
+}
